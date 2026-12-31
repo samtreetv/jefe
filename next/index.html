@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>jefe</title>
+<script>/* links people already have keep working: a room code goes straight to the look it was made in */ if (location.hash.length > 1) location.replace('ring.html' + location.search + location.hash);</script>
+<style>*{box-sizing:border-box}html,body{margin:0;height:100%}body{display:grid;grid-template-columns:1fr 1fr;font:600 17px/1.35 ui-rounded,"SF Pro Rounded",Inter,system-ui,sans-serif;color:#1f2348;background:#dee3df}
+section{position:relative;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:0 24px 7vh;background:center/cover}#r{background-image:url(ring.jpg)}#c{background-image:url(clay.jpg)}
+h1{position:fixed;left:50%;top:28px;transform:translateX(-50%);z-index:2;margin:0;font-size:22px;background:#f6f3eb;padding:7px 20px 9px;border-radius:22px}h2{margin:0 0 12px;font-size:24px;line-height:1;background:#f6f3eb;border-radius:22px;padding:9px 18px 11px}
+div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}a{color:#1f2348;background:#f6f3eb;text-decoration:none;border-radius:24px;padding:13px 22px;min-width:150px;text-align:center;transition:transform .18s}a b{display:block;font-weight:650}a span{font-size:13px;font-weight:500}a:hover{transform:translateY(-3px)}a:active{transform:none}a.k{background:#1f2348;color:#fffdf6}a:focus-visible{outline:3px solid #1f2348;outline-offset:3px}
+@media(max-width:760px){body{grid-template:1fr 1fr/1fr}section{padding-bottom:20px}a{min-width:0;padding:10px 16px}h1{top:12px}h2{font-size:20px}}@media(prefers-reduced-motion:reduce){a{transition:none}}</style></head>
+<body><h1>jefe</h1>
+<section id="r"><h2>ring</h2><div><a class="k" href="ring-alone.html"><b>alone</b><span>slow it, split it, record</span></a><a class="k" href="ring.html"><b>with a guest</b><span>send one link</span></a></div></section>
+<section id="c"><h2>clay</h2><div><a class="k" href="clay.html?alone"><b>alone</b><span>slow it, split it, sculpt it</span></a><a class="k" href="clay.html"><b>with a guest</b><span>send one link</span></a></div></section>
+<script>if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});</script></body></html>
